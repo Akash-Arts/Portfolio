@@ -87,13 +87,14 @@ export default function Skills() {
                                     align="center"
                                     sx={{ fontWeight: "bold", mb: 3, color: "#ccd6d8" }}
                                 >
-                                    Frontend Core
+                                    FullStack Core
                                 </Typography>
                                 <SkillBar skill="HTML5 & CSS3" value={60} />
-                                <SkillBar skill="JavaScript (ES6+)" value={65} />
-                                <SkillBar skill="React.js" value={60} />
-                                <SkillBar skill="Responsive Design" value={90} />
+                                <SkillBar skill="JavaScript" value={65} />
+                                <SkillBar skill="ReactJs" value={60} />
                                 <SkillBar skill="Bootstrap" value={30} />
+                                <SkillBar skill="NodeJS" value={35} />
+                                <SkillBar skill="MongoDB" value={30} />
                             </CardContent>
                         </Card>
                     </Grid>
@@ -119,6 +120,7 @@ export default function Skills() {
                                 <SkillBar skill="CSS Modules" value={75} />
                                 <SkillBar skill="Material-UI" value={70} />
                                 <SkillBar skill="Theme Implementation" value={60} />
+                                <SkillBar skill="Responsive Design" value={90} />
                             </CardContent>
                         </Card>
                     </Grid>
